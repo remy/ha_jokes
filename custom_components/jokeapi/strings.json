@@ -1,0 +1,95 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "JokeAPI",
+        "description": "Add jokes from v2.jokeapi.dev. Filters are entities you can change from the UI or automations."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "JokeAPI is already configured."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "joke": {
+        "name": "Joke"
+      }
+    },
+    "button": {
+      "new_joke": {
+        "name": "New joke"
+      }
+    },
+    "switch": {
+      "safe_mode": {
+        "name": "Safe mode"
+      },
+      "category_programming": {
+        "name": "Category Programming"
+      },
+      "category_misc": {
+        "name": "Category Misc"
+      },
+      "category_dark": {
+        "name": "Category Dark"
+      },
+      "category_pun": {
+        "name": "Category Pun"
+      },
+      "category_spooky": {
+        "name": "Category Spooky"
+      },
+      "category_christmas": {
+        "name": "Category Christmas"
+      },
+      "blacklist_nsfw": {
+        "name": "Block NSFW jokes"
+      },
+      "blacklist_religious": {
+        "name": "Block religious jokes"
+      },
+      "blacklist_political": {
+        "name": "Block political jokes"
+      },
+      "blacklist_racist": {
+        "name": "Block racist jokes"
+      },
+      "blacklist_sexist": {
+        "name": "Block sexist jokes"
+      },
+      "blacklist_explicit": {
+        "name": "Block explicit jokes"
+      }
+    },
+    "select": {
+      "joke_type": {
+        "name": "Joke type",
+        "state": {
+          "any": "Any",
+          "single": "Single",
+          "twopart": "Two part"
+        }
+      },
+      "lang": {
+        "name": "Language",
+        "state": {
+          "en": "English",
+          "cs": "Czech",
+          "de": "German",
+          "es": "Spanish",
+          "fr": "French",
+          "pt": "Portuguese"
+        }
+      }
+    },
+    "text": {
+      "contains": {
+        "name": "Contains"
+      },
+      "id_range": {
+        "name": "ID range"
+      }
+    }
+  }
+}
