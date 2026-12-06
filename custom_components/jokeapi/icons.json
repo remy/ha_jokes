@@ -1,0 +1,74 @@
+{
+  "entity": {
+    "sensor": {
+      "joke": {
+        "default": "mdi:emoticon-lol-outline"
+      }
+    },
+    "button": {
+      "new_joke": {
+        "default": "mdi:dice-multiple"
+      }
+    },
+    "switch": {
+      "safe_mode": {
+        "default": "mdi:shield-check",
+        "state": {
+          "off": "mdi:shield-off-outline"
+        }
+      },
+      "category_programming": {
+        "default": "mdi:code-braces"
+      },
+      "category_misc": {
+        "default": "mdi:shape-outline"
+      },
+      "category_dark": {
+        "default": "mdi:skull-outline"
+      },
+      "category_pun": {
+        "default": "mdi:comment-quote-outline"
+      },
+      "category_spooky": {
+        "default": "mdi:ghost-outline"
+      },
+      "category_christmas": {
+        "default": "mdi:pine-tree"
+      },
+      "blacklist_nsfw": {
+        "default": "mdi:cancel"
+      },
+      "blacklist_religious": {
+        "default": "mdi:cancel"
+      },
+      "blacklist_political": {
+        "default": "mdi:cancel"
+      },
+      "blacklist_racist": {
+        "default": "mdi:cancel"
+      },
+      "blacklist_sexist": {
+        "default": "mdi:cancel"
+      },
+      "blacklist_explicit": {
+        "default": "mdi:cancel"
+      }
+    },
+    "select": {
+      "joke_type": {
+        "default": "mdi:format-list-bulleted-type"
+      },
+      "lang": {
+        "default": "mdi:translate"
+      }
+    },
+    "text": {
+      "contains": {
+        "default": "mdi:text-search"
+      },
+      "id_range": {
+        "default": "mdi:pound"
+      }
+    }
+  }
+}

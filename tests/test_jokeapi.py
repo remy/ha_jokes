@@ -210,3 +210,14 @@ async def test_options_persist_across_reload(hass, aioclient_mock, hass_storage)
     await hass.async_block_till_done()
     assert hass.states.get("switch.jokeapi_category_christmas").state == "on"
     assert last_url(aioclient_mock).path == "/joke/Christmas"
+
+
+async def test_brand_icon_served(hass, aioclient_mock, hass_client):
+    aioclient_mock.get(URL_RE, json=TWOPART)
+    await setup(hass)
+    assert await async_setup_component(hass, "brands", {})
+    client = await hass_client()
+    for image in ("icon.png", "icon@2x.png", "logo.png", "dark_icon.png"):
+        resp = await client.get(f"/api/brands/integration/{DOMAIN}/{image}")
+        assert resp.status == 200, image
+        assert (await resp.read()).startswith(b"\x89PNG")

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="mouth">
+      <path d="M140 214 H372 A116 116 0 0 1 140 214 Z"/>
+    </clipPath>
+  </defs>
+  <!-- speech bubble -->
+  <rect x="16" y="32" width="480" height="360" rx="96" fill="#FFC107"/>
+  <path d="M112 360 L80 488 L248 380 Z" fill="#FFC107" stroke="#FFC107" stroke-width="8" stroke-linejoin="round"/>
+  <!-- laughing eyes -->
+  <g fill="none" stroke="#4E342E" stroke-width="28" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="150,170 190,132 230,170"/>
+    <polyline points="282,170 322,132 362,170"/>
+  </g>
+  <!-- open mouth with tongue -->
+  <path d="M140 214 H372 A116 116 0 0 1 140 214 Z" fill="#4E342E" stroke="#4E342E" stroke-width="12" stroke-linejoin="round"/>
+  <circle cx="256" cy="336" r="64" fill="#E53935" clip-path="url(#mouth)"/>
+</svg>
